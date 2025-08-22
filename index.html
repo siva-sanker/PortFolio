@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio - Siva Sanker S</title>
+  <!-- Bootstrap -->
+  <link href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <!-- Icons -->
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+  
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+    <div class="line-left"></div>
+    <div class="line-right"></div>
+  <!-- NAVBAR -->
+  <nav class="navbar navbar-expand-lg custom-navbar fixed-top">
+    <a class="navbar-brand" href="#">
+      <span class="brand-highlight">S</span>iva Sanker <span class="brand-highlight">S</span>
+    </a>
+    <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ml-auto">
+        <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="#about">About Me</a></li>
+        <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+        <li class="nav-item"><a class="nav-link" href="#skills-education">Skills</a></li>
+        <li class="nav-item"><a class="nav-link" href="#certificates">Certificates</a></li>
+        <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- HOME -->
+  <section id="home" class="home reveal">
+    <div class="content">
+      <div class="textdiv">
+        <h1 class="home-head"><span id="typed-hello">Hello</span>, I am <span style="color:red;">S</span>iva Sanker <span style="color:red;">S</span></h1>
+        <p class="homepara">I build web apps that are 90% functional, 10% magical.</p>
+        <p class="fun-fact">Fun Fact: My code works… most of the time, and when it doesn’t, it’s a “<b>feature</b>.”</p>
+
+
+        <button class="btn btn-danger" onclick="alert('verthe iriyedei :)')">Read more</button>
+      </div>
+      <div class="imgdiv">
+        <img src="./images/img.jpeg" alt="profile">
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="section d-flex align-items-center reveal">
+    <div class="container">
+      <div class="row align-items-center">
+        
+        <!-- Image Left -->
+        <div class="imgdiv">
+          <img src="./images/photo_2025-08-22_14-53-11.jpg" alt="about image" >
+        </div>
+        
+        <!-- Text Right -->
+        <div class="col-md-7">
+          <h2>About Me</h2>
+          <p>
+              I am an MCA graduate and a passionate software developer from Trivandrum, Kerala, with hands-on experience in 
+              Python, MySQL, React, PHP and front-end development. <br> <br>
+              Currently working as a Software Developer Intern, 
+              I enjoy building creative and functional web applications, exploring new technologies, and continuously improving my skills. 
+              I thrive on challenges and love turning ideas into real-world projects."
+          </p>
+        </div>
+        
+      </div>
+    </div>
+  </section>
+
+<!-- PROJECTS -->
+<section id="projects" class="projects-section section reveal">
+  <div class="container">
+    <h2 class="section-title text-center mb-4">My Projects</h2>
+
+    <div class="projects-masonry-wrapper">
+      <div class="projects-masonry">
+        <div class="project-item" onclick="window.open('https://github.com/your-repo-1', '_blank')">
+          <img src="./project-img/airsketch.png" alt="Project 1">
+          <div class="overlay">
+            <h4>Air Sketch</h4>
+            <p>A web app that lets you draw and collaborate in real-time with intuitive sketching tools.</p>
+            <p>Languages use:- Python, Flask, HTML, CSS, JS.</p>
+          </div>
+        </div>
+
+        <div class="project-item" onclick="window.open('https://github.com/your-repo-2', '_blank')">
+          <img src="./project-img/fraud.png" alt="Project 2">
+          <div class="overlay">
+            <h4>Payment Fraud Detection</h4>
+            <p>A system that identifies and prevents fraudulent online transactions in real-time.</p>
+            <p>Languages used:- Python, Django, DbSQLite, HTML, CSS, JS.</p>
+          </div>
+        </div>
+        <div class="project-item" onclick="window.open('https://github.com/siva-sanker/Expense-tracker.git', '_blank')">
+          <img src="./project-img/expense.png" alt="Project 2">
+          <div class="overlay">
+            <h4>Expense Tracker</h4>
+            <p>An app to effortlessly monitor, categorize, and manage your daily expenses.</p>
+            <p>Languages Used:- Python, Django, DbSQLite, HTML, CSS, JS.</p>
+          </div>
+        </div>
+        <div class="project-item" onclick="window.open('https://github.com/siva-sanker/vehicle-maintenance-mgmt.git', '_blank')">
+          <img src="./project-img/maintenance.png" alt="Project 2">
+          <div class="overlay">
+            <h4>Vehicle Maintenance Management</h4>
+            <p>A system to track, schedule, and manage all vehicle maintenance activities efficiently.</p>
+            <p>Languages used:- React TS, HTML, CSS, JS, MSSQL, REST API.</p>
+          </div>
+        </div>
+        <div class="project-item" onclick="window.open('https://github.com/siva-sanker/car-price-prediction.git', '_blank')">
+          <img src="./project-img/prediction.png" alt="Project 2">
+          <div class="overlay">
+            <h4>Car Price Prediction</h4>
+            <p>An AI-powered tool that estimates the market value of a car based on its features.</p>
+            <p>Languages used:- Python, Flask, Numpy, REST API, HTML, CSS, JS.</p>
+          </div>
+        </div>
+        <div class="project-item" onclick="window.open('https://github.com/siva-sanker/resume-builder.git', '_blank')">
+          <img src="./project-img/cv.png" alt="Project 2">
+          <div class="overlay">
+            <h4>Resume Builder</h4>
+            <p>An easy-to-use tool to create professional resumes quickly and efficiently.</p>
+            <p>Languages used:- Python, Flask, Numpy, REST API, HTML, CSS, JS.</p>
+          </div>
+        </div>
+
+        <!-- Add more project items here -->
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- SKILLS & EDUCATION -->
+<section id="skills-education" class="section reveal">
+  <div class="container">
+    <h2 class="text-center mb-5">Education & Skills</h2>
+    <div class="row">
+      
+      <!-- Education Timeline (Left Side) -->
+      <div class="col-md-6">
+        <h3 class="text-center mb-4">Education</h3>
+        <div class="timeline">
+          <div class="timeline-item">
+            <span class="year">2022 - 2024</span>
+            <h5>MCA</h5>
+            <p>APJ KTU University</p>
+          </div>
+          <div class="timeline-item">
+            <span class="year">2019 - 2022</span>
+            <h5>BSc Computer Science</h5>
+            <p>Kerala University</p>
+          </div>
+          <div class="timeline-item">
+            <span class="year">2017 - 2019</span>
+            <h5>Higher Secondary (12th)</h5>
+            <p>State Board, Kerala</p>
+          </div>
+          <div class="timeline-item">
+            <span class="year">2016 - 2017</span>
+            <h5>SSLC (10th)</h5>
+            <p>ICSE</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Skills Chart (Right Side) -->
+      <div class="col-md-6">
+        <h3 class="text-center mb-4">Skills</h3>
+        <canvas id="skillsChart"></canvas>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- CERTIFICATES -->
+<section id="certificates" class="section reveal">
+  <div class="container text-center">
+    <h2>Certificates</h2>
+
+    <div class="cert-collage" id="certGallery">
+      <img src="./certificates/google-analytics.png" alt="Google Analytics Certificate" onclick="openLightbox(this)">
+      <img src="./certificates/hp.png" alt="HP AI Certificate" onclick="openLightbox(this)">
+      <img src="./certificates/project-mgmt.png" alt="Gen AI project Management Certificate" onclick="openLightbox(this)">
+      <img src="./certificates/nptel-cloud.png" alt="NPTEL Cloud Certificate" onclick="openLightbox(this)">
+      <img src="./certificates/accenture.png" alt="Accenture Certificate" onclick="openLightbox(this)">
+      <img src="./certificates/nptel-python.png" alt="NPTEL Python" onclick="openLightbox(this)">
+      <img src="./certificates/python-101.png" alt="Python 101" onclick="openLightbox(this)">
+    </div>
+  </div>
+</section>
+
+<!-- Modal Lightbox -->
+<div id="lightbox" class="lightbox">
+  <span class="close" onclick="closeLightbox()">&times;</span>
+  <img id="lightbox-img">
+</div>
+
+  <!-- CONTACT -->
+  <section id="contact" class="section d-flex align-items-center reveal">
+    <div class="container text-center">
+      <h2>Contact Me</h2>
+      <p>Email: <a href="mailto:mesivasanker@gmail.com">mesivasanker@gmail.com</a></p>
+      <p>LinkedIn: <a href="https://www.linkedin.com/in/siva-sanker-s-b3594b233" target="_blank">My LinkedIn</a></p>
+      <p>Github: <a href="https://github.com/siva-sanker" target="_blank">My GitHub</a></p>
+      <form class="mt-3">
+        <div class="form-group">
+          <textarea class="form-control" rows="4" placeholder="Write a message..." id="contact-text"></textarea>
+        </div>
+        <button class="btn btn-warning" onclick="alert('patoola')">Send</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- Bootstrap JS -->
+   <script src="script.js"></script>
+  <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.9.2/dist/umd/popper.min.js"></script>
+  <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
+</body>
+</html>
