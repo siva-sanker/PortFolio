@@ -49,6 +49,10 @@ function slideProjects(direction) {
   });
 }
 
+function openPdf(){
+  window.open('./resume/Siva_Sanker.pdf','_blank');
+}
+
 
 const ctx = document.getElementById('skillsChart').getContext('2d');
 new Chart(ctx, {
@@ -142,7 +146,7 @@ document.getElementById('contact-text').onclick = () => {
 
     // Create toast element
     const toast = document.createElement('div');
-    toast.innerText = 'Nokkanda work avula!';
+    toast.innerText = 'Mail it!';
     toast.style.background = '#ff4d4d';
     toast.style.color = 'white';
     toast.style.padding = '12px 20px';
